@@ -1,0 +1,68 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="3.5"
+        android:scaleY="3.5"
+        android:translateX="12"
+        android:translateY="12">
+
+        <!-- Fire Glow (Radial Gradient) -->
+        <path android:pathData="M12,12m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:centerX="12"
+                    android:centerY="15"
+                    android:gradientRadius="10"
+                    android:type="radial">
+                    <item
+                        android:color="#4DFF9800"
+                        android:offset="0" />
+                    <item
+                        android:color="#00FF9800"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Logs -->
+        <path
+            android:fillColor="@color/earth_brown_dark"
+            android:pathData="M5,20 L19,17 L19.5,18.5 L5.5,21.5 Z" />
+        <path
+            android:fillColor="@color/earth_brown"
+            android:pathData="M19,20 L5,17 L4.5,18.5 L18.5,21.5 Z" />
+
+        <!-- Flames -->
+        <path
+            android:fillColor="@color/campfire_red"
+            android:pathData="M12,4C12,4 7,9 7,14C7,16.76 9.24,19 12,19C14.76,19 17,16.76 17,14C17,9 12,4 12,4Z" />
+
+        <path
+            android:fillColor="@color/campfire_orange"
+            android:pathData="M12,7C12,7 8.5,11 8.5,14.5C8.5,16.43 10.07,18 12,18C13.93,18 15.5,16.43 15.5,14.5C15.5,11 12,7 12,7Z" />
+
+        <path
+            android:fillColor="@color/campfire_yellow"
+            android:pathData="M12,10C12,10 10,13 10,15C10,16.1 10.9,17 12,17C13.1,17 14,16.1 14,15C14,13 12,10 12,10Z" />
+
+        <!-- Embers/Sparks -->
+        <path
+            android:fillColor="#FFEB3B"
+            android:pathData="M14,6h0.5v0.5h-0.5z" />
+        <path
+            android:fillColor="#FF9800"
+            android:pathData="M9,8h0.5v0.5h-0.5z" />
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M16,11h0.5v0.5h-0.5z" />
+        <path
+            android:fillColor="#FFEB3B"
+            android:pathData="M8,12h0.5v0.5h-0.5z" />
+    </group>
+
+</vector>

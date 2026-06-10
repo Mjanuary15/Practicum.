@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Nature Theme Colors -->
+    <color name="forest_green">#2E7D32</color>
+    <color name="forest_green_dark">#1B5E20</color>
+    <color name="forest_green_light">#81C784</color>
+    <color name="earth_brown">#5D4037</color>
+    <color name="earth_brown_dark">#3E2723</color>
+    <color name="sky_blue">#81D4FA</color>
+    <color name="sand">#F5F5DC</color>
+    <color name="campfire_orange">#FF9800</color>
+    <color name="campfire_red">#F44336</color>
+    <color name="campfire_yellow">#FFC107</color>
+</resources>

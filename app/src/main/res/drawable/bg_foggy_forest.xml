@@ -1,0 +1,141 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="800dp"
+    android:viewportWidth="400"
+    android:viewportHeight="800">
+
+    <!-- Night Sky Background -->
+    <path
+        android:pathData="M0,0h400v800h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="0"
+                android:endY="800"
+                android:type="linear">
+                <item android:offset="0" android:color="#050B14" />
+                <item android:offset="1" android:color="#000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stars -->
+    <path android:fillColor="#FFFFFF" android:pathData="M50,50h1v1h-1z M120,80h1v1h-1z M300,40h1v1h-1z M350,150h1v1h-1z M200,100h1v1h-1z M80,200h1v1h-1z M250,250h1v1h-1z M40,300h1v1h-1z" />
+
+    <!-- Bats in the Sky -->
+    <path android:fillColor="#111111" android:pathData="M150,150 l-5,-2 l5,-1 l5,1 l-5,2 z M155,148 l3,-2 l-3,1 z M145,148 l-3,-2 l3,1 z" />
+    <path android:fillColor="#111111" android:pathData="M180,180 l-4,-2 l4,-1 l4,1 l-4,2 z M184,178 l2,-2 l-2,1 z M176,178 l-2,-2 l2,1 z" />
+
+    <!-- Moon with Glow -->
+    <path
+        android:pathData="M320,100m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="320"
+                android:centerY="100"
+                android:gradientRadius="40"
+                android:type="radial">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#EEEEEE"
+        android:pathData="M320,100m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+
+    <!-- Distant Forest Ridge -->
+    <path
+        android:fillColor="#081209"
+        android:pathData="M0,550 L10,520 L25,540 L40,510 L60,550 L80,520 L110,560 L140,510 L170,570 L200,520 L230,580 L260,510 L290,590 L320,520 L350,600 L380,510 L400,550 V800 H0 Z" />
+
+    <!-- Fog Layer 1 (Distant) -->
+    <path
+        android:pathData="M0,500h400v300h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="500"
+                android:endY="800"
+                android:type="linear">
+                <item android:offset="0" android:color="#00FFFFFF" />
+                <item android:offset="1" android:color="#11A0A0A0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Mid Forest Trees -->
+    <path
+        android:fillColor="#0A1D0C"
+        android:pathData="M30,800 V720 L10,720 L40,650 L25,650 L55,580 L85,650 L70,650 L100,720 L80,720 V800 Z" />
+    <path
+        android:fillColor="#0A1D0C"
+        android:pathData="M180,800 V750 L160,750 L190,690 L175,690 L205,630 L235,690 L220,690 L250,750 L230,750 V800 Z" />
+    <path
+        android:fillColor="#0A1D0C"
+        android:pathData="M340,800 V710 L310,710 L350,630 L330,630 L370,550 L410,630 L390,630 L430,710 L400,710 V800 Z" />
+
+    <!-- Fog Layer 2 (Mid) -->
+    <path
+        android:pathData="M0,600h400v200h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="600"
+                android:endY="800"
+                android:type="linear">
+                <item android:offset="0" android:color="#00FFFFFF" />
+                <item android:offset="1" android:color="#22A0A0A0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Deer Silhouette -->
+    <path
+        android:fillColor="#020803"
+        android:pathData="M110,790 L112,775 L120,770 L140,775 L145,790 L142,800 L110,800 Z" />
+    <path
+        android:fillColor="#020803"
+        android:pathData="M112,775 L110,755 L118,755 L116,773 Z" />
+    <path
+        android:fillColor="#020803"
+        android:pathData="M110,755 L105,745 L108,745 L112,755 Z" />
+    <path
+        android:fillColor="#020803"
+        android:pathData="M118,755 L123,745 L120,745 L116,755 Z" />
+
+    <!-- Wolf Silhouette -->
+    <path
+        android:fillColor="#010401"
+        android:pathData="M210,795 L220,785 L240,785 L250,795 L245,800 L215,800 Z" />
+    <path
+        android:fillColor="#010401"
+        android:pathData="M210,795 L200,785 L205,780 L215,790 Z" />
+
+    <!-- Bear Silhouette -->
+    <path
+        android:fillColor="#010501"
+        android:pathData="M300,780 Q310,765 330,765 Q350,765 360,780 L365,800 L295,800 Z" />
+    <path
+        android:fillColor="#010501"
+        android:pathData="M295,775 Q285,775 285,785 L295,790 Z" />
+
+    <!-- Rabbit Silhouette -->
+    <path
+        android:fillColor="#030903"
+        android:pathData="M50,795 Q55,785 65,785 Q70,785 75,795 Z" />
+    <path
+        android:fillColor="#030903"
+        android:pathData="M52,785 L50,775 L54,785 Z M56,785 L58,775 L60,785 Z" />
+
+    <!-- Close Foreground Tree -->
+    <path
+        android:fillColor="#041205"
+        android:pathData="M260,800 V740 L220,740 L270,660 L245,660 L285,580 L265,580 L300,510 L335,580 L315,580 L355,660 L330,660 L380,740 L340,740 V800 Z" />
+
+    <!-- Owl Eyes in Foreground Tree -->
+    <path android:fillColor="#FFFFCC00" android:pathData="M297,580 a1,1 0 1,1 2,0 a1,1 0 1,1 -2,0 M303,580 a1,1 0 1,1 2,0 a1,1 0 1,1 -2,0" />
+
+    <!-- Ground Darkening -->
+    <path android:pathData="M0,780h400v20h-400z"
+        android:fillColor="#000000" />
+
+</vector>
